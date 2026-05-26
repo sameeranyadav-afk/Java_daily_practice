@@ -32,4 +32,6 @@ ex : git commit "added a new file"
 ------------------------------------------------------------
 1.Push : used to push the files and changes from local repository to remote repository 
 
+$ git remote add origin https://github.com/sameeranyadav-afk/Java_daily_practice.git
+
 syn: git push origin main
