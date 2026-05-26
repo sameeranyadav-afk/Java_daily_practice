@@ -1,0 +1,35 @@
+!Configuration in git :
+
+1.git config --global user.name "sameeranyadav" 
+
+2. git config --global user.email "sameeranyadav@gmail.com"
+
+3. git config --list
+
+--------------------------------------------------------------
+1.Clone : its used to clone our repository in our local machine
+syn: git clone <link >
+ex: git clone https://github.com/sameeranyadav-afk/Java_daily_practice.git
+
+2.Status: its used to display the Status of the code 
+syn : git status
+
+
+
+------------------------------------------------------------
+
+1.Add : adds new or changed files to working directory to git staging area 
+
+syn: git add <file_name >
+ex : git add git_commands.txt
+
+ 
+1. commit : saves the updates 
+
+syn: git commit "some msg"
+ex : git commit "added a new file"
+
+------------------------------------------------------------
+1.Push : used to push the files and changes from local repository to remote repository 
+
+syn: git push origin main
